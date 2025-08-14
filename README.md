@@ -1,7 +1,7 @@
 # jackhenry
 Interview project for Jack Henry.
 
-This projcet retrieves the forecast for a given latitude and longitude.
+This project retrieves the forecast for a given latitude and longitude.
 
 # Building and Running
 
@@ -23,5 +23,6 @@ For example, to get Denver's weather:
 Per the instructions, I only spent about an hour on this project.  A few features I would add to make this production ready:
 
 * Test cases: I would write test cases to validate the code
+* Configurable: Rather than hard coding the listening port and the weather API URL I would use confg file/environment variables
 * Middleware: I would add a request ID to the log object to allow correlating requests across log entries
 * OpenAPI: I would document the api using OpenAPI, as this makes life so much easier for API consumers
